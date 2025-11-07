@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "Gestion Bibliotheque ECE",
+    "version": "1.0.0",
+    "debug": true
+  },
+  "gui": {
+    "window_size": "800x600",
+    "theme": "default",
+    "font_family": "Impact",
+    "font_size": 12,
+    "bg_color": "#c0c0c0"
+  },
+  "database": {
+    "path": "library.db",
+    "backup_enabled": true
+  }
+}
